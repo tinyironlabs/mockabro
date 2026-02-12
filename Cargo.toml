@@ -2,5 +2,10 @@
 name = "mockabro"
 version = "0.1.0"
 edition = "2024"
+license = "Unlicense"
+description = "Minimal schema-driven CSV generator with deterministic seeded output."
+readme = "README.md"
 
 [dependencies]
+csv = "1.3"
+rand = "0.8"
